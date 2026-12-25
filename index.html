@@ -3,139 +3,260 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tanzania HD Store</title>
+<title>TANZANIA HD STORE | Fitness Equipment</title>
+
 <style>
-* { box-sizing: border-box; }
-body {
+* {
+  box-sizing: border-box;
   margin: 0;
+  padding: 0;
+}
+
+body {
   font-family: Arial, sans-serif;
-  background: #f4f7f5;
-  color: #17251d;
-}
-header {
-  background: #075b35;
+  background: #080d0a;
   color: white;
-  padding: 25px 15px;
-  text-align: center;
 }
-header h1 { margin: 0; }
-header p { margin-bottom: 0; }
-nav {
-  background: #063f27;
-  padding: 14px;
-  text-align: center;
+
+header {
+  background: #101a13;
+  padding: 22px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
+
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+  color: #43e477;
+}
+
+.logo span {
+  color: white;
+}
+
 nav a {
   color: white;
   text-decoration: none;
-  margin: 0 12px;
+  margin-left: 18px;
+  font-size: 14px;
 }
+
 .hero {
-  text-align: center;
-  padding: 45px 15px;
-  background: #dcefe3;
+  min-height: 480px;
+  padding: 90px 7%;
+  background:
+  linear-gradient(90deg, #080d0a 15%, #080d0acc 60%, #080d0a66),
+  url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1400");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
 }
-.hero h2 { font-size: 30px; }
-.products {
-  padding: 25px 15px;
-  max-width: 1100px;
-  margin: auto;
+
+.hero-content {
+  max-width: 600px;
 }
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 20px;
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 68px);
+  line-height: 1.08;
+  margin: 20px 0;
 }
-.product {
-  background: white;
-  padding: 15px;
-  border-radius: 12px;
-  text-align: center;
-  box-shadow: 0 3px 12px #0001;
+
+.hero h1 span {
+  color: #43e477;
 }
-.product img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  border-radius: 8px;
+
+.hero p {
+  color: #c7d1ca;
+  line-height: 1.7;
+  margin-bottom: 28px;
 }
-.price {
-  color: #08753f;
+
+.tag {
+  color: #43e477;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.btn {
+  display: inline-block;
+  background: #43e477;
+  color: #071109;
+  padding: 15px 25px;
+  border-radius: 5px;
+  text-decoration: none;
   font-weight: bold;
 }
-.order {
-  display: inline-block;
-  background: #08753f;
-  color: white;
-  padding: 12px 20px;
-  border-radius: 7px;
-  text-decoration: none;
+
+.section {
+  padding: 65px 7%;
 }
-footer {
-  background: #063f27;
-  color: white;
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.sub {
+  color: #aab6ae;
+  margin-bottom: 30px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.product {
+  background: #142019;
+  border: 1px solid #27382c;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.product img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product h3 {
+  margin-bottom: 10px;
+}
+
+.product p {
+  color: #aab6ae;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.price {
+  color: #43e477 !important;
+  font-weight: bold;
+}
+
+.about {
+  background: #101a13;
   text-align: center;
-  padding: 25px;
-  margin-top: 30px;
+}
+
+.about p {
+  color: #c7d1ca;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 15px auto;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #050805;
+  color: #aab6ae;
+}
+
+footer strong {
+  color: #43e477;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav a {
+    margin: 0 7px;
+  }
+
+  .hero {
+    min-height: 420px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>TANZANIA HD STORE</h1>
-<p>Your Fitness Equipment Store</p>
+  <div class="logo">TANZANIA <span>HD STORE</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+  </nav>
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#products">Products</a>
-<a href="#contact">Contact</a>
-</nav>
-
 <section class="hero" id="home">
-<h2>BUILD YOUR DREAM BODY</h2>
-<p>Quality fitness equipment for your home and gym.</p>
-<a class="order" href="#products">Shop Now</a>
+  <div class="hero-content">
+    <div class="tag">TRAIN HARD. LIVE STRONG.</div>
+    <h1>BUILD YOUR <span>STRONGER</span> FUTURE.</h1>
+    <p>
+      Discover quality fitness equipment designed
+      for your home, your gym and your fitness journey.
+    </p>
+    <a href="#products" class="btn">EXPLORE PRODUCTS</a>
+  </div>
 </section>
 
-<section class="products" id="products">
-<h2>Our Products</h2>
+<section class="section" id="products">
+  <h2>OUR COLLECTION</h2>
+  <p class="sub">Everything you need to train stronger.</p>
 
-<div class="product-grid">
+  <div class="products">
 
-<div class="product">
-<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600" alt="Dumbbells">
-<h3>Dumbbell Set</h3>
-<p>Perfect for strength training.</p>
-<p class="price">Contact for price</p>
-<a class="order" href="#contact">Order Now</a>
-</div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=700" alt="Dumbbells">
+      <div class="product-info">
+        <h3>Dumbbell Sets</h3>
+        <p>Build strength with quality training weights.</p>
+        <p class="price">Contact for price</p>
+      </div>
+    </div>
 
-<div class="product">
-<img src="https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=600" alt="Resistance bands">
-<h3>Resistance Bands</h3>
-<p>Train anywhere, anytime.</p>
-<p class="price">Contact for price</p>
-<a class="order" href="#contact">Order Now</a>
-</div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=700" alt="Resistance training">
+      <div class="product-info">
+        <h3>Resistance Bands</h3>
+        <p>Portable equipment for effective workouts.</p>
+        <p class="price">Contact for price</p>
+      </div>
+    </div>
 
-<div class="product">
-<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600" alt="Gym equipment">
-<h3>Home Gym Equipment</h3>
-<p>Bring the gym into your home.</p>
-<p class="price">Contact for price</p>
-<a class="order" href="#contact">Order Now</a>
-</div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700" alt="Gym equipment">
+      <div class="product-info">
+        <h3>Home Gym Machines</h3>
+        <p>Bring your fitness goals into your home.</p>
+        <p class="price">Contact for price</p>
+      </div>
+    </div>
 
-</div>
+  </div>
 </section>
 
-<footer id="contact">
-<h2>Contact TANZANIA HD STORE</h2>
-<p>We are ready to help you find your fitness equipment.</p>
-<p>WhatsApp: Add your business number later</p>
-<p>&copy; 2026 Tanzania HD Store</p>
+<section class="section about" id="about">
+  <h2>MORE THAN FITNESS</h2>
+  <p>
+    TANZANIA HD STORE is here to help people
+    discover quality fitness equipment and build
+    stronger, healthier lifestyles.
+  </p>
+  <a href="#products" class="btn">SHOP OUR COLLECTION</a>
+</section>
+
+<footer>
+  <strong>TANZANIA HD STORE</strong>
+  <p>Train Hard. Live Strong.</p>
+  <p>© 2026 TANZANIA HD STORE. All rights reserved.</p>
 </footer>
 
 </body>
